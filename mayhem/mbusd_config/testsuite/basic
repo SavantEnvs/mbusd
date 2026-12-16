@@ -1,0 +1,12 @@
+device = /dev/ttyUSB0
+speed = 19200
+mode = 8E1
+address = 127.0.0.1
+port = 1502
+maxconn = 8
+retries = 1
+pause = 20
+wait = 300
+timeout = 0
+loglevel = 2
+replyonbroadcast = yes

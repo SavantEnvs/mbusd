@@ -1,0 +1,11 @@
+project: savantenvs/mbusd
+target: mbusd_rtu
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mbusd_rtu/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/mbusd_rtu @@
+    afl: true
+    timeout: 5

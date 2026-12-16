@@ -1,0 +1,11 @@
+project: savantenvs/mbusd
+target: mbusd_config
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mbusd_config/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/mbusd -d -c @@ -L - -p mbusd-no-tty
+    afl: true
+    timeout: 5

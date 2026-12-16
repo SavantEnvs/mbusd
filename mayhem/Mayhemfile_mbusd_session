@@ -1,0 +1,11 @@
+project: savantenvs/mbusd
+target: mbusd_session
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mbusd_session/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/mbusd_session @@
+    afl: true
+    timeout: 5
